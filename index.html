@@ -1,0 +1,230 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <title>Adjany Armenta, software engineer</title>
+    <meta
+      name="description"
+      content="Portfolio of Adjany Armenta, a software engineer from Mexico looking for a software engineering role, remote or with relocation."
+    />
+    <link rel="canonical" href="https://adjanyarmenta.com/" />
+    <link rel="icon" href="img/icon.png" />
+    <meta property="og:title" content="Adjany Armenta, software engineer" />
+    <meta
+      property="og:description"
+      content="Backend projects from Infosys, Banco Base, Mérida's voting platform and Tierra Clara."
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://adjanyarmenta.com/" />
+    <meta property="og:image" content="https://adjanyarmenta.com/img/preview.jpg" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Anton&family=Instrument+Sans:wght@400;500;600&display=swap"
+    />
+    <link rel="stylesheet" href="css/styles.css" />
+  </head>
+  <body>
+    <nav aria-label="Main">
+      <div id="avatar" aria-hidden="true"></div>
+      <details>
+        <summary>Menu</summary>
+        <a href="#home">Home</a>
+        <a href="#infosys">Infosys</a>
+        <a href="#tierra">Tierra Clara</a>
+        <a href="#banco">Banco Base</a>
+        <a href="#ciudad">Diseña tu Ciudad</a>
+        <a href="#contact">Contact</a>
+      </details>
+    </nav>
+
+    <section id="home" data-scene="home">
+      <div class="stage">
+        <h1 class="word"><span>Adjany</span></h1>
+        <div
+          class="character"
+          role="img"
+          aria-label="Drawing of Adjany with curly hair, glasses and a red bow, winking and making a peace sign"
+        ></div>
+        <div class="caption">
+          <p>I'm a software engineer from Mexico.</p>
+          <a class="btn" href="#infosys">See my background</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="infosys" data-scene="infosys">
+      <div class="stage">
+        <h2 class="word"><span>Infosys</span></h2>
+        <svg
+          id="tree"
+          viewBox="0 0 480 300"
+          role="img"
+          aria-label="Four log entries joined in a tree. One is edited and every block above it turns red."
+        ></svg>
+        <div class="caption">
+          <p>A log of everything an AI agent does. Edit one entry and the whole chain above it gives you away.</p>
+          <button data-dialog="d-infosys">Read the story</button>
+        </div>
+      </div>
+    </section>
+
+    <section id="tierra" data-scene="tierra">
+      <div class="stage">
+        <h2 class="word"><span>Tierra</span> <span>Clara</span></h2>
+        <div id="files"></div>
+        <div class="caption">
+          <p>
+            An AI agent that helps legal advisors compare an energy project with ones that came before.
+            <small>Sample files, for illustration</small>
+          </p>
+          <button data-dialog="d-tierra">Read the story</button>
+        </div>
+      </div>
+    </section>
+
+    <section id="banco" data-scene="banco">
+      <div class="stage">
+        <h2 class="word"><span>Banco</span> <span>Base</span></h2>
+        <div id="rack"></div>
+        <div class="caption">
+          <p>
+            Backend for opening bank accounts.
+            <small>Sample routes, for illustration</small>
+          </p>
+          <button data-dialog="d-banco">Read the story</button>
+        </div>
+      </div>
+    </section>
+
+    <section id="ciudad" data-scene="ciudad">
+      <div class="stage">
+        <h2 class="word"><span>Diseña</span> <span>tu Ciudad</span></h2>
+        <canvas id="dots" role="img" aria-label="Thousands of dots gathering into a QR code"></canvas>
+        <div class="caption">
+          <p>Mérida's voting platform received more than 21,000 votes. Here are 21,000 dots.</p>
+          <button data-dialog="d-ciudad">Read the story</button>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" data-scene="contact">
+      <div class="stage">
+        <h2 class="word"><span>Write to me</span></h2>
+        <div class="character" role="img" aria-label="The same drawing, making the peace sign again"></div>
+        <div class="caption">
+          <p>
+            I'm looking for a role as a software engineer, remote or with relocation.
+            <small>adjanyarmenta@gmail.com</small>
+          </p>
+          <div class="links">
+            <a class="btn" href="mailto:adjanyarmenta@gmail.com">Email me</a>
+            <a class="btn" href="Adjany-Armenta-CV.pdf" download>Download CV</a>
+            <a class="btn" href="https://www.linkedin.com/in/adjany-armenta-b0517b220/">LinkedIn</a>
+            <a class="btn" href="https://github.com/AdjanyArmenta">GitHub</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <dialog id="d-infosys" aria-label="Infosys">
+      <form method="dialog"><button>Close</button></form>
+      <div>
+        <h3>DPI Trust Framework</h3>
+
+        <small>Infosys InStep internship, Bangalore, 2026. Python, PostgreSQL</small>
+
+        <h4>The problem</h4>
+        <p>
+          When an AI agent moves money or touches a sensitive record, someone will later ask what it did, and who
+          allowed it. Ordinary logs can be edited.
+        </p>
+        <h4>What we built</h4>
+        <p>
+          A framework that gives each agent a cryptographic identity, blocks anything it hasn't been allowed to do, and
+          records every action.
+        </p>
+        <h4>My part</h4>
+        <p>We were a team of four. I owned the audit trail and the observability module.</p>
+        <h4>How the log works</h4>
+        <p>We used a Merkle tree, so a change to any past entry can be detected.</p>
+        <h4>How it ended</h4>
+        <p>The project placed third at the InStep Project Fest 2026.</p>
+      </div>
+    </dialog>
+    <dialog id="d-tierra" aria-label="Tierra Clara">
+      <form method="dialog"><button>Close</button></form>
+      <div>
+        <h3>Tierra Clara</h3>
+
+        <small>Solo project, Google Cloud Rapid Agent Hackathon 2026. Python, Google ADK, Gemini, MongoDB Atlas</small>
+
+        <h4>The problem</h4>
+        <p>
+          Energy companies bring large projects to Mayan ejidos, communities that hold their land in common. The legal
+          advisors at the NGOs supporting them have to judge each proposal. Tierra Clara compares a proposal with
+          similar past projects and with Mexican federal regulation.
+        </p>
+        <h4>The hard part</h4>
+        <p>The same proposal could get a different ranking each time. A legal advisor can't work with that.</p>
+        <h4>What I did</h4>
+        <p>
+          I traced the variation to two steps where the model's wording changed between runs. I fixed the inputs to the
+          search and added a check that retries malformed answers. It then passed 16 runs in a row.
+        </p>
+        <h4>What I left out</h4>
+        <p>
+          I decided against uploading full contracts. They contain personal data from the communities, and an advisor
+          can describe a proposal without exposing it.
+        </p>
+        <h4>Where it is now</h4>
+        <p>
+          It didn't win. The code is public:
+          <a href="https://github.com/AdjanyArmenta/tierra-clara">github.com/AdjanyArmenta/tierra-clara</a>
+        </p>
+      </div>
+    </dialog>
+    <dialog id="d-banco" aria-label="Banco Base">
+      <form method="dialog"><button>Close</button></form>
+      <div>
+        <h3>Banco Base</h3>
+
+        <small>Software engineering internship, remote, October 2025 to January 2026. Java, Spring Boot, WebFlux</small>
+
+        <h4>What I did</h4>
+        <p>
+          I developed backend services for the account opening platform. I also redesigned the API route definitions to
+          reduce code duplication and improve readability and maintainability for new team members.
+        </p>
+      </div>
+    </dialog>
+    <dialog id="d-ciudad" aria-label="Diseña tu Ciudad">
+      <form method="dialog"><button>Close</button></form>
+      <div>
+        <h3>Diseña tu Ciudad</h3>
+
+        <small>Mérida City Council, citizen voting platform</small>
+
+        <h4>The problem</h4>
+        <p>
+          Mérida needed a way to include people in decisions about their city. The answer was participatory budgeting:
+          residents vote on which projects part of the public budget pays for. The site had to work for everyone,
+          including people who rarely use one.
+        </p>
+        <h4>My part</h4>
+        <p>
+          I was one of three students on a team of five. We designed the interface, built the QR code module and ran the
+          usability sessions.
+        </p>
+        <h4>What happened</h4>
+        <p>
+          After we tested with people who struggled to register, registration errors fell by about 30%. The first
+          edition received more than 21,000 votes.
+        </p>
+      </div>
+    </dialog>
+
+    <script type="module" src="js/main.js"></script>
+  </body>
+</html>
